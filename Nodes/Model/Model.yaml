@@ -1,0 +1,123 @@
+Name: Model
+Type: ModelCategoryFolder
+Children:
+- Name: slotHours
+  Id: g=b509fdffe2bc0c6432e873e9e8ffe0b6
+  Type: BaseDataVariableType
+  DataType: Int32
+  ValueRank: OneDimension
+  ArrayDimensions: [24]
+  Value: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23]
+- Name: slotMinutes
+  Id: g=978e4fa6609594695992f8acb9b6a50b
+  Type: BaseDataVariableType
+  DataType: String
+  ValueRank: OneDimension
+  ArrayDimensions: [2]
+  Value: ["00","30"]
+- Class: DataType
+  Name: monthsFilter
+  Id: g=b823848b47acc843f2ae8a4509a0a311
+  Supertype: Enumeration
+  EnumDefinition: 
+   {
+    "Name": "monthsFilter",
+    "DataType": {
+     "IdType": 2,
+     "Id": "b823848b47acc843f2ae8a4509a0a311",
+     "Namespace": 18
+    },
+    "Fields": [{
+      "Name": "Value0",
+      "Value": 1,
+      "DisplayName": {
+       "LocaleId": "it-IT",
+       "Text": "Gen"
+      }
+     },{
+      "Name": "Value1",
+      "Value": 2,
+      "DisplayName": {
+       "LocaleId": "it-IT",
+       "Text": "Feb"
+      }
+     },{
+      "Name": "Value2",
+      "Value": 3,
+      "DisplayName": {
+       "LocaleId": "it-IT",
+       "Text": "Mar"
+      }
+     },{
+      "Name": "Value3",
+      "Value": 4,
+      "DisplayName": {
+       "LocaleId": "it-IT",
+       "Text": "Apr"
+      }
+     },{
+      "Name": "Value4",
+      "Value": 5,
+      "DisplayName": {
+       "LocaleId": "it-IT",
+       "Text": "Mag"
+      }
+     },{
+      "Name": "Value5",
+      "Value": 6,
+      "DisplayName": {
+       "LocaleId": "it-IT",
+       "Text": "Giu"
+      }
+     },{
+      "Name": "Value6",
+      "Value": 7,
+      "DisplayName": {
+       "LocaleId": "it-IT",
+       "Text": "Lug"
+      }
+     },{
+      "Name": "Value7",
+      "Value": 8,
+      "DisplayName": {
+       "LocaleId": "it-IT",
+       "Text": "Ago"
+      }
+     },{
+      "Name": "Value8",
+      "Value": 9,
+      "DisplayName": {
+       "LocaleId": "it-IT",
+       "Text": "Set"
+      }
+     },{
+      "Name": "Value9",
+      "Value": 10,
+      "DisplayName": {
+       "LocaleId": "it-IT",
+       "Text": "Ott"
+      }
+     },{
+      "Name": "Value10",
+      "Value": 11,
+      "DisplayName": {
+       "LocaleId": "it-IT",
+       "Text": "Nov"
+      }
+     },{
+      "Name": "Value11",
+      "Value": 12,
+      "DisplayName": {
+       "LocaleId": "it-IT",
+       "Text": "Dic"
+      }
+     }]
+   }
+  Children:
+  - Name: ns=0;EnumValues
+    Type: BaseDataVariableType
+    DataType: EnumValueType
+    ModellingRule: None
+    ValueRank: OneDimension
+    ArrayDimensions: [0]
+    Value: [{"TypeId":{"Id":7594},"Body":{"Value":1,"DisplayName":{"LocaleId":"it-IT","Text":"Gen"},"Description":{"NamespaceIndex":-1,"LocaleId":"","Text":""}}},{"TypeId":{"Id":7594},"Body":{"Value":2,"DisplayName":{"LocaleId":"it-IT","Text":"Feb"},"Description":{"NamespaceIndex":-1,"LocaleId":"","Text":""}}},{"TypeId":{"Id":7594},"Body":{"Value":3,"DisplayName":{"LocaleId":"it-IT","Text":"Mar"},"Description":{"NamespaceIndex":-1,"LocaleId":"","Text":""}}},{"TypeId":{"Id":7594},"Body":{"Value":4,"DisplayName":{"LocaleId":"it-IT","Text":"Apr"},"Description":{"NamespaceIndex":-1,"LocaleId":"","Text":""}}},{"TypeId":{"Id":7594},"Body":{"Value":5,"DisplayName":{"LocaleId":"it-IT","Text":"Mag"},"Description":{"NamespaceIndex":-1,"LocaleId":"","Text":""}}},{"TypeId":{"Id":7594},"Body":{"Value":6,"DisplayName":{"LocaleId":"it-IT","Text":"Giu"},"Description":{"NamespaceIndex":-1,"LocaleId":"","Text":""}}},{"TypeId":{"Id":7594},"Body":{"Value":7,"DisplayName":{"LocaleId":"it-IT","Text":"Lug"},"Description":{"NamespaceIndex":-1,"LocaleId":"","Text":""}}},{"TypeId":{"Id":7594},"Body":{"Value":8,"DisplayName":{"LocaleId":"it-IT","Text":"Ago"},"Description":{"NamespaceIndex":-1,"LocaleId":"","Text":""}}},{"TypeId":{"Id":7594},"Body":{"Value":9,"DisplayName":{"LocaleId":"it-IT","Text":"Set"},"Description":{"NamespaceIndex":-1,"LocaleId":"","Text":""}}},{"TypeId":{"Id":7594},"Body":{"Value":10,"DisplayName":{"LocaleId":"it-IT","Text":"Ott"},"Description":{"NamespaceIndex":-1,"LocaleId":"","Text":""}}},{"TypeId":{"Id":7594},"Body":{"Value":11,"DisplayName":{"LocaleId":"it-IT","Text":"Nov"},"Description":{"NamespaceIndex":-1,"LocaleId":"","Text":""}}},{"TypeId":{"Id":7594},"Body":{"Value":12,"DisplayName":{"LocaleId":"it-IT","Text":"Dic"},"Description":{"NamespaceIndex":-1,"LocaleId":"","Text":""}}}]

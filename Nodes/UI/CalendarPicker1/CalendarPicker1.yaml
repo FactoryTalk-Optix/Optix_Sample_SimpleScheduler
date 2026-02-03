@@ -1,0 +1,4 @@
+Name: CalendarPicker1
+Type: FolderType
+Children:
+- File: CalendarPickerComponents/CalendarPickerComponents.yaml
